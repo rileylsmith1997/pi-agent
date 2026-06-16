@@ -1,0 +1,5 @@
+{
+    "urls": [
+        { "name": "lm-studio", "url": "http://127.0.0.1:1234", "token": "$LM_STUDIO_TOKEN" }
+    ]
+}

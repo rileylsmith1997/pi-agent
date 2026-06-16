@@ -1,0 +1,15 @@
+{
+  "lastChangelogVersion": "0.79.1",
+  "enableInstallTelemetry": false,
+  "packages": [
+    "npm:pi-lmstudio"
+  ],
+  "defaultProvider": "lmstudio/lm-studio",
+  "defaultModel": "qwen/qwen3-4b-2507",
+  "retry": {
+    "enabled": true
+  },
+  "quietStartup": true,
+  "defaultProjectTrust": "never",
+  "defaultThinkingLevel": "off"
+}
